@@ -1,0 +1,321 @@
+/* dashboard pegawai */
+.container_dashboard {
+    height: 170px;
+    margin-top: 100px;
+    width: 550px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 50px;
+}
+
+.container_dashboard h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.container_dashboard h2:hover {
+    color: navy;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_dashboard p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: black;
+    margin-left: 30px;
+}
+
+.container_dashboard input {
+    height: 40px;
+    width: 440px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-top: 5px;
+    margin-left: 30px;    
+}
+
+.container_dashboard button {
+    height: 40px;
+    width: 490px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.container_dashboard button:hover {
+    background-color: navy;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* unit gawat darurat */
+.container_ugd {
+    height: 170px;
+    width: 550px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    position: absolute;
+    margin-left: 710px;
+}
+
+.container_ugd h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    font-weight: bold;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.container_ugd h2:hover {
+    color: red;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_ugd p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 30px;
+}
+
+.container_ugd input {
+    height: 40px;
+    width: 455px;
+    margin-left: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.container_ugd button {
+    height: 40px;
+    width: 490px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.container_ugd button:hover {
+    background-color: green;
+    transition: background-color 0.3s ease-in-out;
+    border: none;
+    color: white;
+}
+
+/* container marketplace */
+.container_marketplace {
+    height: 170px;
+    width: 550px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+.container_marketplace h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.container_marketplace h2:hover {
+    color: navy;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_marketplace p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 30px;
+}
+
+.container_marketplace button {
+    height: 40px;
+    width: 490px;
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.container_marketplace button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+/* container keluhan */
+.container_keluhan {
+    height: 170px;
+    width: 550px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 710px;
+}
+
+.container_keluhan h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.container_keluhan h2:hover {
+    color: navy;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_keluhan p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 30px;
+}
+
+.container_keluhan button {
+    height: 40px;
+    width: 490px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 30px;
+}
+
+.container_keluhan button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    border: none;
+    color: white;
+}
+
+/* container akun */
+.container_akun {
+    height: 170px;
+    width: 550px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.container_akun h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.container_akun h2:hover {
+    color: navy;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_akun p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 30px;
+}
+
+.container_akun button {
+    height: 40px;
+    width: 490px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.container_akun button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    color: white;
+    border: none;
+}
+
+/* container job */ 
+.container_job {
+    height: 170px;
+    width: 550px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 710px;
+    position: absolute;
+}
+
+.container_job h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.container_job h2:hover {
+    color: navy;
+    transition: color 0.3s ease-in-out;
+}
+
+.container_job p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    margin-left: 30px;
+}
+
+.container_job button {
+    height: 40px;
+    width: 490px;
+    background-color: white;
+    border: 1px solid black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: black;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.container_job button:hover {
+    background-color: navy;
+    transition: background-color 0.3s ease-in-out;
+    border: none;
+    color: white;
+}
